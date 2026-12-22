@@ -525,13 +525,31 @@ Une succession d'arènes dans lesquelles vous devez tuer le boss avant d'accéde
 
 ---
 
-## <ins>A Mod Designed for Modders / Un mod pensé pour les moddeurs</ins>
+## <ins>Mods Designed for Modders / Mods pensés pour les moddeurs</ins>
 
 <table>
 <tr>
 <th width="30%">Mod</th>
 <th width="35%">English</th>
 <th width="35%">Français</th>
+</tr>
+
+<tr>
+<td valign="top">
+
+<a href="https://github.com/Deratiseur/Animation"><b>Derat's Animation pack</b></a>
+
+</td>
+<td valign="top">
+
+192 creature animations (and more) to use in your mods.
+
+</td>
+<td valign="top">
+
+192 animations de créatures (et plus) à utiliser pour vos mods.
+
+</td>
 </tr>
 
 <tr>
