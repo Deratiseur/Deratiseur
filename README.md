@@ -542,12 +542,12 @@ Une succession d'arènes dans lesquelles vous devez tuer le boss avant d'accéde
 </td>
 <td valign="top">
 
-465 creature animations (and more) to use in your mods.
+471 creature animations (and more) to use in your mods.
 
 </td>
 <td valign="top">
 
-465 animations de créatures (et plus) à utiliser pour vos mods.
+471 animations de créatures (et plus) à utiliser pour vos mods.
 
 </td>
 </tr>
